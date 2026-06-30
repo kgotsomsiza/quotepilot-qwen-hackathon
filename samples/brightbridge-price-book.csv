@@ -1,0 +1,25 @@
+category,service,price,unit,description
+Home Repairs,Call-out and assessment,ZAR 350,per visit,Includes travel inside the core service area and the first diagnostic check
+Home Repairs,Standard repair labour first hour,ZAR 450,first hour,Minor plumbing or handyman labour once on site
+Home Repairs,Additional repair labour,ZAR 320,per hour,Charged after the first hour in 30 minute increments
+Home Repairs,Same-day or next-day urgency surcharge,ZAR 250,fixed,Applies when the customer needs help today or tomorrow
+Home Repairs,After-hours or Sunday surcharge,ZAR 450,fixed,Only accepted when capacity is confirmed
+Home Repairs,Under-cabinet water damage check,ZAR 180,fixed,Visual inspection and moisture-risk advice
+Home Repairs,Silicone reseal small area,ZAR 280,fixed,Labour only for a small sink or basin reseal
+Home Repairs,Tap replacement labour,ZAR 520,fixed,Labour only; tap and connectors quoted separately
+Tech and Website Help,Remote website diagnosis first 30 minutes,ZAR 300,first 30 minutes,Contact form email delivery theme plugin or hosting triage
+Tech and Website Help,Website fix labour,ZAR 420,per hour,WordPress front-end or site configuration fixes after diagnosis
+Tech and Website Help,Contact form repair package,ZAR 850,fixed,One form mail routing check and test submission
+Tech and Website Help,Hosting email or DNS handover check,ZAR 650,fixed,Reviews MX SPF DNS basics and gives a change list
+Tech and Website Help,Small content edit package,ZAR 480,fixed,Up to five small text or image edits on an existing site
+Tutoring,Online maths tutoring,ZAR 220,per hour,Grade 8 to Grade 12 support over video call
+Tutoring,In-person maths tutoring,ZAR 280,per hour,Johannesburg within 20 km of CBD
+Tutoring,Exam prep two-week plan,ZAR 1800,fixed,Ten weekday one-hour online sessions
+Tutoring,Diagnostic assessment session,ZAR 250,per session,One learner assessment and study plan
+Pricing Rules,Travel outside the core service area,,,Quote travel before booking
+Pricing Rules,Materials and parts are separate,,,Materials are not included unless a line item says included
+Pricing Rules,Emergency and same-day requests,,,Same-day and next-day surcharges may apply; ask for address and photos before confirming
+Pricing Rules,Payment terms,,,Payment by EFT or card after quote approval; deposits may be requested for materials above R1000
+Pricing Rules,Cancellation rule,,,No charge if cancelled before dispatch; R250 late cancellation if the technician is already travelling
+Pricing Rules,Website access rule,,,Website fixes that require admin hosting or DNS access need written permission before changes
+Pricing Rules,Tutoring readiness rule,,,Confirm learner grade topic exam date and preferred schedule before confirming recurring sessions

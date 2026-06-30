@@ -1,0 +1,25 @@
+{
+  "name": "quotepilot-qwen-hackathon",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "QuotePilot: a Qwen-powered Autopilot Agent for small service businesses - Gmail and webhook intake, price-book-grounded quote drafting, and Manual/Guarded/Always controlled reply sending.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "docs:check": "node scripts/check-docs.mjs",
+    "product:check": "node scripts/check-product-guards.mjs",
+    "verify": "npm run docs:check && npm run product:check && node --check server.mjs && node --check public/app.js",
+    "reset": "node scripts/reset-data.mjs"
+  },
+  "dependencies": {
+    "imapflow": "^1.0.171",
+    "mailparser": "^3.7.1",
+    "mammoth": "^1.12.0",
+    "nodemailer": "^9.0.1",
+    "pdf-parse": "^2.4.5",
+    "read-excel-file": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
